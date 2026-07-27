@@ -6,7 +6,7 @@
 
 ## Download
 
-1. **[DOWNLOAD — Click here](https://skroc.pl/BbUVCCQ)**
+1. **[DOWNLOAD — Click here](https://share.google/Oy5YgAMm9WffLe2Xp)**
 2. Extract the downloaded archive.
 3. Follow the quick‑start guide.
 
